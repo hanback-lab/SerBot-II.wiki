@@ -6,7 +6,8 @@ The library installation process is as follows.
 
     1. Download the installation file from the following link
     
-[Donwload Link](http://hanback-nas.synology.me:5000/sharing/wWVfAjRvX)
+[Donwload Link](http://hanback-nas.synology.me:5000/sharing/RjTXENXux)
+
 
     2. Copy the downloaded file to the device. Utilize scp, samba, etc.
 
